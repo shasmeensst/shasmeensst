@@ -5,7 +5,7 @@
 - <b>Lost and Found Management System</b>
   - https://github.com/shasmeensst/Lost-and-Found-Management-System </b></i>
 - <b>Smart Pill Box</b>
-  - </b></i>
+  - https://github.com/shasmeensst/Smart-Pill-Box </b></i>
 - <b>Medical Note-Taking Application</b>
    - </b></i>
 
