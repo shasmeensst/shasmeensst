@@ -3,7 +3,7 @@
 <h2>👩🏼‍💻 Academic Projects:</h2>
 
 - <b>Lost and Found Management System</b>
-  - </b></i>
+  - https://github.com/shasmeensst/Lost-and-Found-Management-System </b></i>
 - <b>Smart Pill Box</b>
   - </b></i>
 - <b>Medical Note-Taking Application</b>
