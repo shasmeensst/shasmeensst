@@ -1,7 +1,20 @@
-## Hi there 👋
+<h1>Hi, I'm Shasmeen! </h1>
+
+<h2>👩🏼‍💻 Academic Projects:</h2>
+
+- <b>Lost and Found Management System</b>
+  - </b></i>
+- <b>Smart Pill Box</b>
+  - </b></i>
+- <b>Medical Note-Taking Application</b>
+   - </b></i>
+
+
+
+
 
 <!--
-**shasmeensst/shasmeensst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
