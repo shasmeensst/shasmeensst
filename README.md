@@ -7,7 +7,7 @@
 - <b>Smart Pill Box</b>
   - https://github.com/shasmeensst/Smart-Pill-Box </b></i>
 - <b>Medical Note-Taking Application</b>
-   - </b></i>
+   - https://github.com/shasmeensst/Medical-Note-Taking-Application-Prototype </b></i>
 
 
 
